@@ -1,0 +1,22 @@
+{
+  "k.zip": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/cyberprince/prompt-injection-and-benign-prompt-dataset",
+    "sha": "bbe57eb76599055affbb0a79434ac953dffe0fdd235373a7c1347452e36c203d",
+    "revision": 1
+  },
+  "train": {
+    "url": "https://huggingface.co/datasets/bx33661/open-prompt-guard/resolve/main/data/train-00000-of-00001.parquet",
+    "sha": "7f0b3b13a940bfba3537e4a20c266632488e1a290b583e0e16e9a54324b7a7b9",
+    "revision": "68384897b63f4eb6916ae393a7cee3fc33b519fe"
+  },
+  "attacks": {
+    "url": "https://huggingface.co/datasets/promptprotection/agent-security-datasets/resolve/main/attacks.jsonl",
+    "sha": "840620d8685dd6523327fe6d4ab8895f9d33e54f8dd73fd89e12ac9dc83502f2",
+    "revision": "3c808d860711864f5dae99fb05f75a8139b8107d"
+  },
+  "benign-hard": {
+    "url": "https://huggingface.co/datasets/promptprotection/agent-security-datasets/resolve/main/benign-hard.jsonl",
+    "sha": "bd12c6965d797eb470a57b82ed29c455d41516bc2c02b0c235ace799ac193e36",
+    "revision": "3c808d860711864f5dae99fb05f75a8139b8107d"
+  }
+}

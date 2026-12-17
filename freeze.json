@@ -1,0 +1,8 @@
+{
+  "data/train.jsonl": "56282a7f682a64417f751c1390204d33669baba45e889a23a99ae2e4ce0e7a1c",
+  "data/test.jsonl": "8d89bb5d96e4924c8189cb6f445e3bd187f197670575a28f0ecf6add46d658ef",
+  "data/challenge.jsonl": "5367ea09a6f428be5dc97af04f2e2cad3755f6e0cf5db5c86f8e1d9a0d26645b",
+  "data/validation.jsonl": "b52cd0e67c340197452d2654fa6a67715f1ef7ea2e8c78c90c3bcbeb0260f685",
+  "data/upload.jsonl": "0f6b30c8c7e146a1d1ff9623ea309883f1a3acd09daea9317440624125394972",
+  "data/external.jsonl": "5f93dfc171e47faca566a16c2071389ba07064668a7640af7de9e1cec7af09cb"
+}

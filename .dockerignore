@@ -1,0 +1,7 @@
+.env*
+.git
+raw
+data
+results
+*.tgz
+*.gz

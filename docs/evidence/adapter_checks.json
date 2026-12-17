@@ -1,0 +1,10 @@
+{
+  "files": {
+    "adapter_model.safetensors": "9a6fdc3efb80bf0cc07870084f7ba05eb3d9aa8e0d54d3600a0642eee75686e6",
+    "adapter_config.json": "cf7a9eb7efbcf1ac405d094867d43bfe3db352094799173baf5b92e0a2980264"
+  },
+  "tensors": 192,
+  "parameters": 10911744,
+  "base": "togethercomputer/Qwen3.5-2B",
+  "revision": null
+}

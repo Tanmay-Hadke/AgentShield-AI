@@ -1,0 +1,9 @@
+torch==2.14.0
+transformers==5.14.1
+safetensors==0.8.0
+pandas==2.3.3
+pyarrow==23.0.1
+requests==2.34.2
+python-dotenv==1.2.4
+adaption==0.21.0
+matplotlib==3.10.6

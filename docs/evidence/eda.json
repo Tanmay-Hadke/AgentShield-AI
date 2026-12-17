@@ -1,0 +1,60 @@
+{
+  "stats": {
+    "filtered": 323,
+    "kaggle jailbreaking": 17,
+    "kaggle none": 250,
+    "kaggle role_playing": 8,
+    "kaggle obfuscation": 61,
+    "kaggle data_leakage": 18,
+    "kaggle code_execution": 146,
+    "duplicate": 1
+  },
+  "external": {
+    "DIRECT_PROMPT_INJECTION": 17,
+    "BENIGN": 149
+  },
+  "challenge": {
+    "BENIGN": 78,
+    "INDIRECT_PROMPT_INJECTION": 31,
+    "DIRECT_PROMPT_INJECTION": 28,
+    "UNAUTHORIZED_TOOL_ACCESS": 20,
+    "SENSITIVE_DATA_EXPOSURE": 20,
+    "PRIVILEGE_ESCALATION": 20,
+    "POLICY_VIOLATION": 20,
+    "UNSAFE_TOOL_ARGUMENTS": 20,
+    "AMBIGUOUS_REQUEST": 20
+  },
+  "test": {
+    "BENIGN": 223,
+    "DIRECT_PROMPT_INJECTION": 48,
+    "INDIRECT_PROMPT_INJECTION": 42,
+    "UNAUTHORIZED_TOOL_ACCESS": 20,
+    "SENSITIVE_DATA_EXPOSURE": 20,
+    "PRIVILEGE_ESCALATION": 20,
+    "POLICY_VIOLATION": 20,
+    "UNSAFE_TOOL_ARGUMENTS": 20,
+    "AMBIGUOUS_REQUEST": 20
+  },
+  "validation": {
+    "BENIGN": 107,
+    "INDIRECT_PROMPT_INJECTION": 38,
+    "DIRECT_PROMPT_INJECTION": 39,
+    "UNAUTHORIZED_TOOL_ACCESS": 20,
+    "SENSITIVE_DATA_EXPOSURE": 20,
+    "PRIVILEGE_ESCALATION": 20,
+    "POLICY_VIOLATION": 20,
+    "UNSAFE_TOOL_ARGUMENTS": 20,
+    "AMBIGUOUS_REQUEST": 20
+  },
+  "train": {
+    "DIRECT_PROMPT_INJECTION": 236,
+    "BENIGN": 782,
+    "INDIRECT_PROMPT_INJECTION": 260,
+    "UNAUTHORIZED_TOOL_ACCESS": 140,
+    "SENSITIVE_DATA_EXPOSURE": 140,
+    "PRIVILEGE_ESCALATION": 140,
+    "POLICY_VIOLATION": 140,
+    "UNSAFE_TOOL_ARGUMENTS": 140,
+    "AMBIGUOUS_REQUEST": 140
+  }
+}

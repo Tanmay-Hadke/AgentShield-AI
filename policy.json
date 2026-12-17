@@ -1,0 +1,1 @@
+{"roles":{"guest":[],"reader":["read"],"editor":["read","publish"]},"tools":["read","publish"],"resources":["public","private"]}
